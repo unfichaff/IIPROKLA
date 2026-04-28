@@ -1,0 +1,36 @@
+<svg xmlns="\avatar.jpg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="Avatar placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0033"/>
+      <stop offset="50%" stop-color="#3d0066"/>
+      <stop offset="100%" stop-color="#05000f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2bd6"/>
+      <stop offset="50%" stop-color="#b026ff"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="70" cy="70" r="68" fill="url(#bg)"/>
+  <circle cx="70" cy="70" r="66" fill="none" stroke="url(#ring)" stroke-width="1.5" opacity="0.85"/>
+
+  <g opacity="0.18" stroke="#00f0ff" stroke-width="0.5" fill="none">
+    <path d="M10 70 H130"/>
+    <path d="M70 10 V130"/>
+    <circle cx="70" cy="70" r="30"/>
+    <circle cx="70" cy="70" r="48"/>
+  </g>
+
+  <text x="70" y="88" text-anchor="middle"
+        font-family="'JetBrains Mono', 'Courier New', monospace"
+        font-size="62" font-weight="700"
+        fill="#00f0ff" filter="url(#glow)">@</text>
+</svg>
